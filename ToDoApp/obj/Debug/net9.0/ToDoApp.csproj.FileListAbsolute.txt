@@ -1,0 +1,14 @@
+C:\My Projects\ToDoApp\ToDoApp\obj\Debug\net9.0\ToDoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\My Projects\ToDoApp\ToDoApp\obj\Debug\net9.0\ToDoApp.AssemblyInfoInputs.cache
+C:\My Projects\ToDoApp\ToDoApp\obj\Debug\net9.0\ToDoApp.AssemblyInfo.cs
+C:\My Projects\ToDoApp\ToDoApp\obj\Debug\net9.0\ToDoApp.csproj.CoreCompileInputs.cache
+C:\My Projects\ToDoApp\ToDoApp\bin\Debug\net9.0\ToDoApp.exe
+C:\My Projects\ToDoApp\ToDoApp\bin\Debug\net9.0\ToDoApp.deps.json
+C:\My Projects\ToDoApp\ToDoApp\bin\Debug\net9.0\ToDoApp.runtimeconfig.json
+C:\My Projects\ToDoApp\ToDoApp\bin\Debug\net9.0\ToDoApp.dll
+C:\My Projects\ToDoApp\ToDoApp\bin\Debug\net9.0\ToDoApp.pdb
+C:\My Projects\ToDoApp\ToDoApp\obj\Debug\net9.0\ToDoApp.dll
+C:\My Projects\ToDoApp\ToDoApp\obj\Debug\net9.0\refint\ToDoApp.dll
+C:\My Projects\ToDoApp\ToDoApp\obj\Debug\net9.0\ToDoApp.pdb
+C:\My Projects\ToDoApp\ToDoApp\obj\Debug\net9.0\ToDoApp.genruntimeconfig.cache
+C:\My Projects\ToDoApp\ToDoApp\obj\Debug\net9.0\ref\ToDoApp.dll
